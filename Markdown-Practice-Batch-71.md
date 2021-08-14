@@ -40,6 +40,8 @@ To know more information about the course, please visit [Content Writing Course]
 
 Creating a link to a web page. [Digital Marketing Course](https://ect.co.in/digital-marketing-course/)
 
+[Link Text](https://ect.co.in/best-content-writing-course-in-lucknow/)
+
 
 
 
