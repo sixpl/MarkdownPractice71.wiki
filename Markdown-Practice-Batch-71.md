@@ -21,6 +21,15 @@ S.No. | Name | Batch | Grade | Status
 
 ![Bridge the Gap](https://github.com/sixpl/MarkdownPractice71/blob/main/Article_do_you_need_to_bridge_the_gap-1_web750x400.jpg)
 
+Creating a new Link
+
+To know more information about the course, please visit [Content Writing Course](https://ect.co.in/content-writing-courses/) page.
+
+Creating a link to an email address: 
+[My Email Address](mailto:saket@ect.co.in)
+
+
+
 
 
 
