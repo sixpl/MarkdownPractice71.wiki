@@ -19,6 +19,12 @@ S.No. | Name | Batch | Grade | Status
 
 ## Upload an Image
 
+![Bridge the Gap](https://github.com/sixpl/MarkdownPractice71/blob/main/Article_do_you_need_to_bridge_the_gap-1_web750x400.jpg)
+
+
+
+
+
 
 
 
